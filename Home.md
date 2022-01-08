@@ -1,0 +1,9 @@
+# Algorithms notes
+
+## Arrays
+
+* Majority element can be found in _O(n)_ using [Boyer-Moore algo](https://www.cs.ou.edu/~rlpage/dmtools/mjrty.pdf) (called MJRTY).
+
+## Graphs
+
+* Shortest cycle can be found in _O(n^3)_ using modification of Floyd-Warshall algo to find all cycles of form _... -> a -> k -> b -> ..._ where path from _a_ to _b_ is the shortest one consisting of vertices _1 .. k - 1_ only. The idea was found in [this Quora answer](https://www.quora.com/Can-Floyd-Warshall-algorithm-be-used-to-find-shortest-cycle-in-an-undirected-graph/answer/Jay-Chu-28). See my Timus [1004](https://acm.timus.ru/problem.aspx?space=1&num=1004) problem [solution](https://github.com/907th/code-challenges/blob/master/Timus/1004/solution.cpp) for the implementation.
