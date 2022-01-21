@@ -1,3 +1,31 @@
+# C++ notes
+
+## Output formatting
+
+Setting fixed precision for floating point numbers on `cout`:
+```c++
+#include <iostream>
+#include <iomanip>
+cout.setf(ios::fixed);
+cout.precision(10);
+cout << number;
+// or
+cout << fixed << setprecision(4);
+cout << number;
+```
+
+Setting fixed width buffer with filling on `cout`:
+```c++
+#include <iostream>
+#include <iomanip>
+cout.width(5);
+cout.fill('x');
+cout << something;
+// or
+cout << setw(2) << setfill('0') << something;
+```
+_Note: The buffer width will be reset to 0 after each output!_
+
 # Algorithms notes
 
 ## Arrays
