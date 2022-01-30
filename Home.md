@@ -30,7 +30,7 @@ _Note: The buffer width will be reset to 0 after each output!_
 
 ## Arrays
 
-* Majority element can be found in _O(n)_ using [Boyer-Moore algo](https://www.cs.ou.edu/~rlpage/dmtools/mjrty.pdf) (called MJRTY).
+* Majority element can be found in _O(n)_ using [Boyer-Moore algo](https://www.cs.ou.edu/~rlpage/dmtools/mjrty.pdf) (called MJRTY). See Timus [1510](https://acm.timus.ru/problem.aspx?space=1&num=1510) and its [solution](https://github.com/907th/code-challenges/blob/master/Timus/1510/solution.cpp).
 
 ## Graphs
 
