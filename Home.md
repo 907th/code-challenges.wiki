@@ -1,3 +1,31 @@
+# Challenges
+
+## TODO List
+
+Find strong math proofs for solutions of the following problems:
+
+* [Timus 1494](Timus/1494/solution.cpp)
+* [Timus 1725](Timus/1725/solution.cpp)
+* [Timus 1222](Timus/1222/solution.rs)
+* [Timus 2000](Timus/2000/solution.rs)
+
+# Rust notes
+
+## Output formatting
+
+Printing floating point numbers with fixed precision:
+```rust
+println!("{:.4}", 0.01); // "0.0100"
+
+```
+
+Printing numbers with leading zeroes:
+```rust
+println!("{:0>4}", 19); // "0019"
+```
+
+More information on formatting is in [the `std::fmt` docs](https://doc.rust-lang.org/std/fmt/).
+
 # C++ notes
 
 ## Output formatting
