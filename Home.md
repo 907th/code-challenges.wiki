@@ -2,7 +2,7 @@
 
 ## TODO List
 
-Find strong math proofs for solutions of the following problems:
+Find strong math proofs for the solutions of the following problems:
 
 * [Timus 1494](Timus/1494/solution.cpp)
 * [Timus 1725](Timus/1725/solution.cpp)
