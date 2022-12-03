@@ -1,14 +1,3 @@
-# Challenges
-
-## TODO List
-
-Find strong math proofs for the solutions of the following problems:
-
-* [Timus 1494](Timus/1494/solution.cpp)
-* [Timus 1725](Timus/1725/solution.cpp)
-* [Timus 1222](Timus/1222/solution.rs)
-* [Timus 2000](Timus/2000/solution.rs)
-
 # Rust notes
 
 ## Output formatting
