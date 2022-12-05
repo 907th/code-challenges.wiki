@@ -15,6 +15,15 @@ println!("{:0>4}", 19); // "0019"
 
 More information on formatting is in [the `std::fmt` docs](https://doc.rust-lang.org/std/fmt/).
 
+## Taking first/last (which are also min/max) element in BTreeMap/BTreeSet in O(1) amortized
+
+Unless [`map_first_last`](https://github.com/rust-lang/rust/issues/62924) feature is stabilised use double-ended iterator:
+```rust
+let s: BTreeSet<E> = BTreeSet::new();
+let first: Option<&E> = s.iter().next();
+let last: Option<&E> = s.iter().next_back();
+```
+
 # C++ notes
 
 ## Output formatting
